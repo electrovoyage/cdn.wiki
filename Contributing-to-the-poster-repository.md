@@ -16,7 +16,10 @@ After downloading the above program, clone this repository into a folder. You ca
 - Click **Code** and then click the option to open the repository in your editor of choice, e.g. Visual Studio or GitHub Desktop.
 - Run `git clone "https://github.com/electrovoyage/cdn.git"`
 
-I recommend creating a new branch for your additions, and then creating a pull request to `main` when done.
+For testing, you will also need to clone [another repository](https://github.com/electrovoyage/portal-poster-repository). You will need Python 3.12+ and the following modules:
+- `ttkbootstrap`
+- `tkinter`
+- `requests`
 
 ## Documenting posters
 Time for the actual poster part of the project.
