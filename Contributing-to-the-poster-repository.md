@@ -16,7 +16,7 @@ After downloading the above program, clone this repository into a folder. You ca
 - Click **Code** and then click the option to open the repository in your editor of choice, e.g. Visual Studio or GitHub Desktop.
 - Run `git clone "https://github.com/electrovoyage/cdn.git"`
 
-For testing, you will also need to clone [another repository](https://github.com/electrovoyage/portal-poster-repository). You will need Python 3.12+ and the following modules:
+For testing, you will also need to clone [another repository](https://github.com/electrovoyage/portal-poster-repository/tree/stable). You will need Python 3.12+ and the following modules:
 - `ttkbootstrap`
 - `tkinter`
 - `requests`
@@ -120,3 +120,18 @@ Set `folder` to the name of the folder in `/cdn/posters` the frames are in, and 
     "frames": 23
 }
 ```
+
+## Testing your poster
+After all of this, you will need to test your poster. The first step is rebuilding the asset bundle. This process consists of two steps:
+1. Move the previously downloaded `main.exe` from [electrovoyage/executable-data-packer](https://github.com/electrovoyage/executable-data-packer/releases/latest) into `/cdn/posters`
+2. Run `/cdn/pack_posters.bat`
+
+That's it! Now you have an up-to-date asset bundle.
+
+Then, open a command prompt in the folder with the downloaded code from [electrovoyage/portal-poster-repository](https://github.com/electrovoyage/portal-poster-repository/tree/stable). Copy the previously generated `/cdn/posters/assets.packed` into the folder with the code. Then, run the following command:
+```
+py main.py --pack assets.packed
+```
+
+If it launches successfully, find your poster using the search bar at the top (this searches for words from the `contents` field!) and click it.
+See if the display on the right shows the contents and image correctly. If it's multiframe, see if the animation works correctly. The frames should switch roughly every half second.
