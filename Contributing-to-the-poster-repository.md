@@ -59,6 +59,7 @@ Don't include small Aperture logos in the corner like on this poster:
 
 ![underground_80s_alert](https://github.com/user-attachments/assets/e9f916c4-4292-4abd-9dd6-abf656c4449c)
 
+* `image` is the name of the image for this poster. This is *not* a full URL, rather, a path relative to `/cdn/posters`. For example, for `/cdn/posters/underground_bonobos.png`, this would be `underground_bonobos.png`.
 
 * `style` is the recommended style for usage of this poster/sign. The style strings are as follows:
     - `any` - no recommendations, usable anywhere
@@ -77,7 +78,15 @@ tests.
         - `ep2` - Fits into Half-Life 2: Episode 2
         - `hl2` - Fits into the base Half-Life 2 game
     - `csgo`- Fits only into particular CS:GO maps
+* The last field is `sources`. This is a list of games where this poster can be found. This can be:
+    * `Half-Life 2`
+    * `Half-Life 2: Episode 1`
+    * `Half-Life 2: Episode 2`
+    * `CS:GO`
+    * `Portal`
+    * `Portal 2`
 
+Here's an example poster:
 ```
 {
         "material": "signage/underground_airpockets01",
