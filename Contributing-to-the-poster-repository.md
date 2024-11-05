@@ -32,7 +32,7 @@ To avoid merge conflicts, also add `assets.packed` to gitignore.
 ## Documenting posters
 Time for the actual poster part of the project.
 Open `posters.json` in a text editor. Then open Hammer and either [GCFScape](https://nemstools.github.io/pages/GCFScape-Download.html) or [VPKEdit](https://github.com/craftablescience/VPKEdit).
-With the help of Hammer, locate posters that aren't yet on the repository. Get their names and export them with VPKEdit or GCFScape, depending on which you chose.
+With the help of Hammer, locate posters that aren't yet on the repository. Get their names and export them with VPKEdit or GCFScape, depending on which you chose. Make sure to export with alpha enabled, unless the poster uses the alpha layer as a mask for something like phong.
 Then, convert them to PNG and add them to `posters.json`:
 ```
 {
