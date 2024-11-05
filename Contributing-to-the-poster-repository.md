@@ -27,6 +27,63 @@ Where `resources` is the symlink and `posters` is the actual folder. Don't forge
 
 You can do this by running `mklink /J resources posters` in a command prompt after entering the folder, into which you cloned this repository.
 
+To avoid merge conflicts, also add `assets.packed` to gitignore.
+
 ## Documenting posters
 Time for the actual poster part of the project.
-First of all
+Open `posters.json` in a text editor. Then open Hammer and either [GCFScape](https://nemstools.github.io/pages/GCFScape-Download.html) or [VPKEdit](https://github.com/craftablescience/VPKEdit).
+With the help of Hammer, locate posters that aren't yet on the repository. Get their names and export them with VPKEdit or GCFScape, depending on which you chose.
+Then, convert them to PNG and add them to `posters.json`:
+```
+{
+        "material": "",
+        "contents": "",
+        "image": "",
+        "style": "",
+        "sources": []
+}
+```
+Fill out all the fields according to the poster's data.
+* `material` is the name of the poster's VMT without the extension, e.g. `signage/arrow01`.
+* `contents` is a string that documents the text on the poster. For example, for the following poster:
+![underground_70swelcome](https://github.com/user-attachments/assets/f9b4a97d-4a7c-471b-9f58-013d67f4f5af)
+
+would have this in the the `contents` field:
+```
+Welcome to\naperture!\nWhere the science is theoretical but your $60 is FACT!
+```
+Capitalization doesn't really matter, but it *is* displayed in a field in the app so make sure to not get too silly.
+Also, triple-check your grammar. It can be really confusing when you're trying to search for something, but can't find anything just because the contents of the poster have a spelling mistake.
+
+Don't include small Aperture logos in the corner like on this poster: 
+
+![underground_80s_alert](https://github.com/user-attachments/assets/e9f916c4-4292-4abd-9dd6-abf656c4449c)
+
+
+* `style` is the recommended style for usage of this poster/sign. The style strings are as follows:
+    - `any` - no recommendations, usable anywhere
+    - `rusty` - Some posters and signs fit decently well into both old Aperture and Portal 1 styles.
+        - `old` - any Old Aperture style
+            - `50s` - 1950s old Aperture. Repulsion gel, optimistic Cave Johnson, testing *"the best, and you are it"*.
+            - `60s` - 1960s. Aperture sealed off. Conducting a lot of unusual experiments.
+            - `70s` - 1970s. Propulsion gel, testing homeless people for $60.
+            - `80s` - 1980s. Cave is ill, Aperture is working on brain mapping and AI development, forcing employees to test, including Conversion gel 
+tests.
+        - `p1` - Portal 1 style
+    - `clean` - Clean, Wheatley style or BTS.
+    - `grown` - Overgrown Aperture, before GLaDOS' reawakening.
+    - `halflife` - Fits into any Half-Life 2-based game
+        - `ep1` - Fits into Half-Life 2: Episode 1
+        - `ep2` - Fits into Half-Life 2: Episode 2
+        - `hl2` - Fits into the base Half-Life 2 game
+    - `csgo`- Fits only into particular CS:GO maps
+
+```
+{
+        "material": "signage/underground_airpockets01",
+        "contents": "DANGER:\nIN THE EVENT OF FLOODING, SEEK AIR POCKETS",
+        "image": "underground_airpockets01.png",
+        "style": "old",
+        "sources": ["Portal 2"]
+}
+```
