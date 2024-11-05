@@ -30,6 +30,8 @@ You can do this by running `mklink /J resources posters` in a command prompt aft
 
 To avoid merge conflicts, also add `assets.packed` to gitignore.
 
+To later merge, create your own branch or fork of this repository and [start a pull request]() when done
+
 ## Documenting posters
 Time for the actual poster part of the project.
 Open `posters.json` in a text editor. Then open Hammer and either [GCFScape](https://nemstools.github.io/pages/GCFScape-Download.html) or [VPKEdit](https://github.com/craftablescience/VPKEdit).
@@ -136,3 +138,6 @@ py main.py --pack assets.packed
 
 If it launches successfully, find your poster using the search bar at the top (this searches for words from the `contents` field!) and click it.
 See if the display on the right shows the contents and image correctly. If it's multiframe, see if the animation works correctly. The frames should switch roughly every half second.
+
+## When you're done
+After documenting the posters and signs you have chosen, you will need to create a pull request to the `main` branch of this repository. After I finish reviewing your pull request, your signs will be merged into the repository and will now be part of the project! If you contributed, thank you!
