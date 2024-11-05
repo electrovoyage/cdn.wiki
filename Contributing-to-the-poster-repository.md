@@ -30,7 +30,7 @@ You can do this by running `mklink /J resources posters` in a command prompt aft
 
 To avoid merge conflicts, also add `assets.packed` to gitignore.
 
-To later merge, create your own branch or fork of this repository and [start a pull request]() when done
+To later merge, create your own branch or fork of this repository and [start a pull request](https://github.com/electrovoyage/cdn/wiki/Contributing-to-the-poster-repository#when-youre-done) when done with your contributions.
 
 ## Documenting posters
 Time for the actual poster part of the project.
