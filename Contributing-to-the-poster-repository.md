@@ -33,6 +33,9 @@ To avoid merge conflicts, also add `assets.packed` to gitignore.
 Time for the actual poster part of the project.
 Open `posters.json` in a text editor. Then open Hammer and either [GCFScape](https://nemstools.github.io/pages/GCFScape-Download.html) or [VPKEdit](https://github.com/craftablescience/VPKEdit).
 With the help of Hammer, locate posters that aren't yet on the repository. Get their names and export them with VPKEdit or GCFScape, depending on which you chose. Make sure to export with alpha enabled, unless the poster uses the alpha layer as a mask for something like phong.
+
+### Regular posters
+Most posters' VTFs only have one frame. For such VTFs, follow the steps below.
 Then, convert them to PNG and add them to `posters.json`:
 ```
 {
@@ -94,5 +97,26 @@ Here's an example poster:
         "image": "underground_airpockets01.png",
         "style": "old",
         "sources": ["Portal 2"]
+}
+```
+
+### Multiframe posters
+Some rare posters and signs, like Portal 2's `signage/underground_depth`, have several frames. This is done to have multiple variants of the same poster, but only one VMT. For such signs, follow the same steps as above but *don't* save the frames as PNGs just yet.
+For animated posters, create a new folder in `/cdn/posters` with the poster's name. In it, save every frame as a separate PNG, named `<frame number>.png`, starting with `1.png`. For example, here's the folder for `signage/underground_depth`:
+
+![folder for `signage/underground_depth`](https://github.com/user-attachments/assets/ea350738-85b9-42fa-9744-3b0442eb424c)
+
+Then, create a JSON file, named `<sign name>_data.json`, e.g. `underground_depth_data.json`. In it, write down its frame count and base folder:
+```
+{
+    "folder": "",
+    "frames": 0
+}
+```
+Set `folder` to the name of the folder in `/cdn/posters` the frames are in, and `frames` to the amount of frames. For example: 
+```
+{
+    "folder": "underground_depth",
+    "frames": 23
 }
 ```
