@@ -60,7 +60,7 @@ would have this in the the `contents` field:
 Welcome to\naperture!\nWhere the science is theoretical but your $60 is FACT!
 ```
 Capitalization doesn't really matter, but it *is* displayed in a field in the app so make sure to not get too silly.
-Also, triple-check your grammar. It can be really confusing when you're trying to search for something, but can't find anything just because the contents of the poster have a spelling mistake.
+Also, triple-check your grammar. It can be really confusing when you're trying to search for something, but can't find anything just because the contents of the poster were documented with a spelling mistake.
 
 Don't include small Aperture logos in the corner like on this poster: 
 
